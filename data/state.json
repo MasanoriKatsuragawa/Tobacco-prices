@@ -2690,11 +2690,20 @@
       "recordCount": 3,
       "fetchedAt": "2026-12-01T18:56:00+09:00",
       "parsedAt": "2026-12-01T18:56:00+09:00"
+    },
+    "1ff0e3e0c636": {
+      "url": "https://www.mof.go.jp/policy/tab_salt/topics/20261207_kouriteika.pdf",
+      "etag": "\"8381-66215b54fb900\"",
+      "lastModified": "Tue, 08 Dec 2026 02:00:36 GMT",
+      "sha256": "fa9a4bda8046924d14766b415034218eafb696bf4ca3aa2866e0b3b48f40ec4b",
+      "recordCount": 4,
+      "fetchedAt": "2026-12-08T16:06:40+09:00",
+      "parsedAt": "2026-12-08T16:06:40+09:00"
     }
   },
   "index": {
-    "etag": "\"126d1-66188e3b4fe00\"",
-    "lastModified": "Tue, 01 Dec 2026 02:00:24 GMT"
+    "etag": "\"1277f-66215b54076c0\"",
+    "lastModified": "Tue, 08 Dec 2026 02:00:35 GMT"
   },
-  "lastRunAt": "2026-12-07T11:32:27+09:00"
+  "lastRunAt": "2026-12-08T16:06:40+09:00"
 }
