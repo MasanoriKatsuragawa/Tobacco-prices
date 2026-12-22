@@ -2717,11 +2717,29 @@
       "recordCount": 2,
       "fetchedAt": "2026-12-16T00:24:44+09:00",
       "parsedAt": "2026-12-16T00:24:44+09:00"
+    },
+    "a1eb90c73133": {
+      "url": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+      "etag": "\"deb6-6631b38f34dc0\"",
+      "lastModified": "Mon, 21 Dec 2026 02:00:31 GMT",
+      "sha256": "ab4f2a9c06582ea05ecc6f203387f986cea7c9025b0a352c1143e09c9b38ddc5",
+      "recordCount": 208,
+      "fetchedAt": "2026-12-22T11:40:57+09:00",
+      "parsedAt": "2026-12-22T11:40:57+09:00"
+    },
+    "93d4493bb1dc": {
+      "url": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteika.pdf",
+      "etag": "\"11edb-6631b38e40b80\"",
+      "lastModified": "Mon, 21 Dec 2026 02:00:30 GMT",
+      "sha256": "5159dbbae46a6e4dbd8a413c462a110b653ee654f511fd66fc2661d81cdcbdf2",
+      "recordCount": 11,
+      "fetchedAt": "2026-12-22T11:40:58+09:00",
+      "parsedAt": "2026-12-22T11:40:58+09:00"
     }
   },
   "index": {
-    "etag": "\"128dd-662a2869e28c0\"",
-    "lastModified": "Tue, 15 Dec 2026 02:00:43 GMT"
+    "etag": "\"12a47-6631b38e40b80\"",
+    "lastModified": "Mon, 21 Dec 2026 02:00:30 GMT"
   },
-  "lastRunAt": "2026-12-21T09:23:51+09:00"
+  "lastRunAt": "2026-12-22T11:40:58+09:00"
 }
